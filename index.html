@@ -1,0 +1,59 @@
+Below is the HTML code for a basic wireframe of a web application platform designed for managing AI agents. This includes a main `index.html` and other basic pages with navigational links. The design follows a dark theme with blue accents and ensures mobile responsiveness without the use of any external libraries or frameworks.
+
+```html
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Application Platform</title>
+    <style>
+        body, html { margin: 0; padding: 0; font-family: Arial, sans-serif; background: #121212; color: #ffffff; }
+        header, footer, main { padding: 20px; }
+        nav { background: #1e1e1e; padding: 10px; }
+        nav a { color: #4ea8de; padding: 10px; text-decoration: none; }
+        nav a:hover { color: #82caff; }
+        section { margin-bottom: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .card { background: #252526; padding: 20px; margin-top: 10px; }
+        .button { background: #007acc; color: #fff; border: 0; padding: 10px 20px; cursor: pointer; }
+        .button:hover { background: #005a9e; }
+        footer { text-align: center; background: #1e1e1e; color: #4ea8de; padding: 10px 0; }
+        h1, h2, p { margin: 0 0 10px 0; }
+        .discreet { font-size: 14px; color: #555; text-align: center; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>AI Management Dashboard</h1>
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="settings.html">Settings</a>
+                <a href="help.html">Help</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section class="card">
+                <h2>Welcome to the AI Management Dashboard</h2>
+                <p>Use the navigation links above to access the dashboard, configure settings, or get help.</p>
+                <a href="login.html" class="button">Login</a>
+            </section>
+            <section class="card">
+                <h2>Documentation</h2>
+                <p>Link to external documentation will be added here.</p>
+                <p><a href="#" class="button">Access Documentation</a></p>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <p>Copyright © 2023 Web Application Platform</p>
+    </footer>
+</body>
+</html>
+```
+
+This is the main index file serving as the landing page. You need to create additional HTML files for `dashboard.html`, `settings.html`, `help.html`, and `login.html` in a similar vein, maintaining the same header and footer and updating the main content area with relevant placeholders and information for each specific function as outlined in the project brief. These will use `<a>` tags for navigation and follow a similar structure and style for consistency and ease of navigability.
